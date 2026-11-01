@@ -62,5 +62,5 @@ The result is `build/package/my_app-1.0-win64.zip`. It holds the executable, the
 
 ## Go further
 
-- README: [Distribute an application](Home#distribute-an-application) and [Configure a consumer](Home#configure-a-consumer).
+- [Distribute an application](building#distribute-an-application) and [Configure a consumer](building#configure-a-consumer).
 - Back to the [tutorial index](Tutorial), or try the [Showcase Guide](showcases).

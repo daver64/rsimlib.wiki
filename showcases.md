@@ -6,7 +6,7 @@ See also the [Example Gallery](Examples) for a screenshot and controls page for 
 
 The [Tutorial](Tutorial) covers the basics lesson by lesson.
 
-simlib's demonstrations are independent applications rather than one large sample. Start with these three purpose-built showcases, then use the focused examples listed below to explore an individual subsystem. The [README example list](Home#running-the-examples) is the complete executable catalog.
+simlib's demonstrations are independent applications rather than one large sample. Start with these three purpose-built showcases, then use the focused examples listed below to explore an individual subsystem. The [Example Gallery](Examples) is the complete executable catalog.
 
 ## The Three Showcase Apps
 
